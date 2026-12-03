@@ -2,50 +2,250 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://burakgulmez.com/teaching.html</loc>
-    <lastmod>2026-12-03T15:53:58.769Z</lastmod>
+    <lastmod>2026-12-03T16:18:05.854Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/ozbakir2021modelling.html</loc>
+    <lastmod>2026-12-03T16:18:05.937Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/korhan2026driven.html</loc>
+    <lastmod>2026-12-03T16:18:05.971Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2026integrated.html</loc>
+    <lastmod>2026-12-03T16:18:05.893Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2026convolutional.html</loc>
+    <lastmod>2026-12-03T16:18:05.877Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2026code.html</loc>
+    <lastmod>2026-12-03T16:18:05.883Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2026artificial3.html</loc>
+    <lastmod>2026-12-03T16:18:05.895Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2026artificial.html</loc>
+    <lastmod>2026-12-03T16:18:05.868Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2025hybrid.html</loc>
+    <lastmod>2026-12-03T16:18:05.901Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2025attention.html</loc>
+    <lastmod>2026-12-03T16:18:05.896Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2024multi2.html</loc>
+    <lastmod>2026-12-03T16:18:05.904Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2024electricity.html</loc>
+    <lastmod>2026-12-03T16:18:05.910Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2024advancements.html</loc>
+    <lastmod>2026-12-03T16:18:05.904Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2023stock.html</loc>
+    <lastmod>2026-12-03T16:18:05.910Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2023optimizasyonu.html</loc>
+    <lastmod>2026-12-03T16:18:05.916Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2023improved.html</loc>
+    <lastmod>2026-12-03T16:18:05.973Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2022yapay.html</loc>
+    <lastmod>2026-12-03T16:18:05.925Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2022novel.html</loc>
+    <lastmod>2026-12-03T16:18:05.925Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2022market.html</loc>
+    <lastmod>2026-12-03T16:18:05.925Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2019social.html</loc>
+    <lastmod>2026-12-03T16:18:05.940Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2018simultaneous.html</loc>
+    <lastmod>2026-12-03T16:18:05.940Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2017training.html</loc>
+    <lastmod>2026-12-03T16:18:05.940Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2017adaptive.html</loc>
+    <lastmod>2026-12-03T16:18:05.950Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2015koloni.html</loc>
+    <lastmod>2026-12-03T16:18:05.967Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/ay2022lstm.html</loc>
+    <lastmod>2026-12-03T16:18:05.925Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/altunpala2016erciyes.html</loc>
+    <lastmod>2026-12-03T16:18:05.958Z</lastmod>
   </url>
   <url>
     <loc>https://burakgulmez.com/preprints.html</loc>
-    <lastmod>2026-12-03T15:53:58.778Z</lastmod>
+    <lastmod>2026-12-03T16:18:05.868Z</lastmod>
   </url>
   <url>
     <loc>https://burakgulmez.com/memberships.html</loc>
-    <lastmod>2026-12-03T15:53:58.773Z</lastmod>
+    <lastmod>2026-12-03T16:18:05.858Z</lastmod>
   </url>
   <url>
     <loc>https://burakgulmez.com/experience.html</loc>
-    <lastmod>2026-12-03T15:53:58.765Z</lastmod>
+    <lastmod>2026-12-03T16:18:05.845Z</lastmod>
   </url>
   <url>
     <loc>https://burakgulmez.com/conferences.html</loc>
-    <lastmod>2026-12-03T15:53:58.777Z</lastmod>
+    <lastmod>2026-12-03T16:18:05.861Z</lastmod>
   </url>
   <url>
     <loc>https://burakgulmez.com/blog.html</loc>
-    <lastmod>2026-12-03T15:53:58.778Z</lastmod>
+    <lastmod>2026-12-03T16:18:05.973Z</lastmod>
   </url>
   <url>
     <loc>https://burakgulmez.com/articles.html</loc>
-    <lastmod>2026-12-03T15:53:58.775Z</lastmod>
+    <lastmod>2026-12-03T16:18:05.861Z</lastmod>
   </url>
   <url>
     <loc>https://burakgulmez.com/awards.html</loc>
-    <lastmod>2026-12-03T15:53:58.771Z</lastmod>
+    <lastmod>2026-12-03T16:18:05.855Z</lastmod>
   </url>
   <url>
     <loc>https://burakgulmez.com/books.html</loc>
-    <lastmod>2026-12-03T15:53:58.778Z</lastmod>
+    <lastmod>2026-12-03T16:18:05.868Z</lastmod>
   </url>
   <url>
     <loc>https://burakgulmez.com/education.html</loc>
-    <lastmod>2026-12-03T15:53:58.767Z</lastmod>
+    <lastmod>2026-12-03T16:18:05.848Z</lastmod>
   </url>
   <url>
     <loc>https://burakgulmez.com/index.html</loc>
-    <lastmod>2026-12-03T15:53:58.764Z</lastmod>
+    <lastmod>2026-12-03T16:18:05.835Z</lastmod>
   </url>
   <url>
     <loc>https://burakgulmez.com/projects.html</loc>
-    <lastmod>2026-12-03T15:53:58.767Z</lastmod>
+    <lastmod>2026-12-03T16:18:05.850Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/ay2022kmeans.html</loc>
+    <lastmod>2026-12-03T16:18:05.921Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/emmerich2023multi.html</loc>
+    <lastmod>2026-12-03T16:18:05.921Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2016hareketi.html</loc>
+    <lastmod>2026-12-03T16:18:05.958Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2017stochastic.html</loc>
+    <lastmod>2026-12-03T16:18:05.950Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2017training2.html</loc>
+    <lastmod>2026-12-03T16:18:05.956Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2018ssim.html</loc>
+    <lastmod>2026-12-03T16:18:05.940Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2021covid.html</loc>
+    <lastmod>2026-12-03T16:18:05.938Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2022monkeypoxhybridnet.html</loc>
+    <lastmod>2026-12-03T16:18:05.935Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2022prediction.html</loc>
+    <lastmod>2026-12-03T16:18:05.925Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2022zaman.html</loc>
+    <lastmod>2026-12-03T16:18:05.973Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2023novel.html</loc>
+    <lastmod>2026-12-03T16:18:05.910Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2023rkiye.html</loc>
+    <lastmod>2026-12-03T16:18:05.910Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2023yeri.html</loc>
+    <lastmod>2026-12-03T16:18:05.920Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2024comprehensive.html</loc>
+    <lastmod>2026-12-03T16:18:05.902Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2024multi.html</loc>
+    <lastmod>2026-12-03T16:18:05.904Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2024stock.html</loc>
+    <lastmod>2026-12-03T16:18:05.909Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2025deep.html</loc>
+    <lastmod>2026-12-03T16:18:05.900Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2025novel.html</loc>
+    <lastmod>2026-12-03T16:18:05.898Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2026artificial2.html</loc>
+    <lastmod>2026-12-03T16:18:05.877Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2026banana.html</loc>
+    <lastmod>2026-12-03T16:18:05.888Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2026comparative.html</loc>
+    <lastmod>2026-12-03T16:18:05.888Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/gulmez2026dragon.html</loc>
+    <lastmod>2026-12-03T16:18:05.886Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/korhan2026asset.html</loc>
+    <lastmod>2026-12-03T16:18:05.888Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/korhan2026hybrid.html</loc>
+    <lastmod>2026-12-03T16:18:05.883Z</lastmod>
+  </url>
+  <url>
+    <loc>https://burakgulmez.com/pub/tapkan2022constraint.html</loc>
+    <lastmod>2026-12-03T16:18:05.925Z</lastmod>
   </url>
 </urlset>
