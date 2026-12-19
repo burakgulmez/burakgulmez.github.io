@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.9.38">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,13 +12,10 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -43,14 +40,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-aa1e8db71cc26d8b86bb068083c09110.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-c86ef36ecf7eae6036b334546d219b7e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-aa1e8db71cc26d8b86bb068083c09110.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-741d0af5dfbd25bf954a36c1b3044fca.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-1603ca6efcc389c4ba091edbb9af30c9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-741d0af5dfbd25bf954a36c1b3044fca.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -78,11 +75,13 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<meta name="description" content="Improved discrete queuing search algorithm for traveling salesman problem">
+<meta name="description" content="The traveling salesman problem (TSP) is a well-known NP-hard discrete combinatorial optimization problem, and exact approaches such as branch-and-bound,…">
 <meta name="citation_title" content="Improved discrete queuing search algorithm for traveling salesman problem">
 <meta name="citation_author" content="Burak Gülmez">
-<meta name="citation_publication_date" content="2023">
+<meta name="citation_publication_date" content="2023/07/31">
 <meta name="citation_inbook_title" content="International Research in Engineering Sciences VI">
+<meta name="citation_doi" content="10.5281/zenodo.23037710">
+<meta name="citation_abstract" content="The traveling salesman problem (TSP) is a well-known NP-hard discrete combinatorial optimization problem, and exact approaches such as branch-and-bound, cutting planes and dynamic programming become ineffective as the number of nodes grows. This chapter applies the Queuing Search Algorithm (QSA), a recent metaheuristic, to the TSP for the first time. To adapt QSA to this combinatorial problem, solution arrays are converted to discrete values with an order-based decoding approach, the initial population is generated with the roulette wheel method, and the 2-opt local search is applied at every iteration to accelerate convergence and improve solution quality, yielding the Improved Discrete QSA (IQSA). Standard QSA and IQSA were run ten times on 31 TSPLIB benchmark instances ranging from 30 to 1002 cities, and mean values, standard deviations and gaps to the best-known solutions are reported. IQSA reaches the optimum on several instances and stays close to it on the others, clearly outperforming the standard QSA and the other algorithms compared. IQSA is therefore a very effective algorithm for the TSP and can be applied to other combinatorial and discrete problem types in future work. Keywords: Traveling salesman problem, Queuing search algorithm, Metaheuristics, Combinatorial optimization, 2-opt, TSPLIB Publication details: Book chapter in: International Research in Engineering Sciences VII, edited by Arif Emre Dursun, pp. 31-56. Eğitim Publishing, Konya, Türkiye, July 2023. ISBN: 978-625-6489-68-4. How to cite / Kaynak gösterimi APA 7: Gülmez, B. (2023). Improved Discrete Queuing Search Algorithm for Traveling Salesman Problem. In A. Dursun (Ed.), International Research in Engineering Sciences VII (pp. 31–56). Eğitim Publishing. https://doi.org/10.5281/zenodo.23037710 IEEE: B. Gülmez, &quot;Improved Discrete Queuing Search Algorithm for Traveling Salesman Problem,&quot; in International Research in Engineering Sciences VII , A. Dursun, Ed. Konya, Türkiye: Eğitim Publishing, 2023, pp. 31–56, doi: 10.5281/zenodo.23037710. Chicago: Gülmez, Burak. 2023. &quot;Improved Discrete Queuing Search Algorithm for Traveling Salesman Problem.&quot; In International Research in Engineering Sciences VII , edited by Arif Emre Dursun, 31–56. Konya, Türkiye: Eğitim Publishing. https://doi.org/10.5281/zenodo.23037710. MLA 9: Gülmez, Burak. &quot;Improved Discrete Queuing Search Algorithm for Traveling Salesman Problem.&quot; International Research in Engineering Sciences VII , edited by Arif Emre Dursun, Eğitim Publishing, 2023, pp. 31–56. https://doi.org/10.5281/zenodo.23037710. Harvard: Gülmez, B. (2023) 'Improved Discrete Queuing Search Algorithm for Traveling Salesman Problem', in A. Dursun (Ed.), International Research in Engineering Sciences VII . Konya, Türkiye: Eğitim Publishing, pp. 31–56. doi: 10.5281/zenodo.23037710. BibTeX: @incollection{Gulmez2023improved, author = {Gülmez, Burak}, title = {Improved Discrete Queuing Search Algorithm for Traveling Salesman Problem}, booktitle = {International Research in Engineering Sciences VII}, editor = {Dursun, Arif Emre}, pages = {31--56}, year = {2023}, publisher = {Eğitim Publishing}, address = {Konya, Türkiye}, isbn = {978-625-6489-68-4}, doi = {10.5281/zenodo.23037710} }">
 
 
 <meta property="og:title" content="Improved discrete queuing search algorithm for traveling salesman problem – Burak Gülmez">
@@ -373,15 +372,19 @@ ul.task-list li input[type="checkbox"] {
 <!-- calistir.py tarafından veriler.xlsx'ten üretilir. -->
 <p><strong>Burak Gülmez</strong></p>
 <p><em>International Research in Engineering Sciences VI</em>, 2023.</p>
+<p>DOI: <a href="https://doi.org/10.5281/zenodo.23037710">10.5281/zenodo.23037710</a></p>
+<h2 class="anchored">Abstract</h2>
+<p class="yayin-ozet">The traveling salesman problem (TSP) is a well-known NP-hard discrete combinatorial optimization problem, and exact approaches such as branch-and-bound, cutting planes and dynamic programming become ineffective as the number of nodes grows. This chapter applies the Queuing Search Algorithm (QSA), a recent metaheuristic, to the TSP for the first time. To adapt QSA to this combinatorial problem, solution arrays are converted to discrete values with an order-based decoding approach, the initial population is generated with the roulette wheel method, and the 2-opt local search is applied at every iteration to accelerate convergence and improve solution quality, yielding the Improved Discrete QSA (IQSA). Standard QSA and IQSA were run ten times on 31 TSPLIB benchmark instances ranging from 30 to 1002 cities, and mean values, standard deviations and gaps to the best-known solutions are reported. IQSA reaches the optimum on several instances and stays close to it on the others, clearly outperforming the standard QSA and the other algorithms compared. IQSA is therefore a very effective algorithm for the TSP and can be applied to other combinatorial and discrete problem types in future work. Keywords: Traveling salesman problem, Queuing search algorithm, Metaheuristics, Combinatorial optimization, 2-opt, TSPLIB Publication details: Book chapter in: International Research in Engineering Sciences VII, edited by Arif Emre Dursun, pp. 31-56. Eğitim Publishing, Konya, Türkiye, July 2023. ISBN: 978-625-6489-68-4. How to cite / Kaynak gösterimi APA 7: Gülmez, B. (2023). Improved Discrete Queuing Search Algorithm for Traveling Salesman Problem. In A. Dursun (Ed.), International Research in Engineering Sciences VII (pp. 31–56). Eğitim Publishing. https://doi.org/10.5281/zenodo.23037710 IEEE: B. Gülmez, "Improved Discrete Queuing Search Algorithm for Traveling Salesman Problem," in International Research in Engineering Sciences VII , A. Dursun, Ed. Konya, Türkiye: Eğitim Publishing, 2023, pp. 31–56, doi: 10.5281/zenodo.23037710. Chicago: Gülmez, Burak. 2023. "Improved Discrete Queuing Search Algorithm for Traveling Salesman Problem." In International Research in Engineering Sciences VII , edited by Arif Emre Dursun, 31–56. Konya, Türkiye: Eğitim Publishing. https://doi.org/10.5281/zenodo.23037710. MLA 9: Gülmez, Burak. "Improved Discrete Queuing Search Algorithm for Traveling Salesman Problem." International Research in Engineering Sciences VII , edited by Arif Emre Dursun, Eğitim Publishing, 2023, pp. 31–56. https://doi.org/10.5281/zenodo.23037710. Harvard: Gülmez, B. (2023) 'Improved Discrete Queuing Search Algorithm for Traveling Salesman Problem', in A. Dursun (Ed.), International Research in Engineering Sciences VII . Konya, Türkiye: Eğitim Publishing, pp. 31–56. doi: 10.5281/zenodo.23037710. BibTeX: @incollection{Gulmez2023improved, author = {Gülmez, Burak}, title = {Improved Discrete Queuing Search Algorithm for Traveling Salesman Problem}, booktitle = {International Research in Engineering Sciences VII}, editor = {Dursun, Arif Emre}, pages = {31--56}, year = {2023}, publisher = {Eğitim Publishing}, address = {Konya, Türkiye}, isbn = {978-625-6489-68-4}, doi = {10.5281/zenodo.23037710} }</p>
 <h2 class="anchored">Cite (BibTeX)</h2>
 <pre class="bibtex">@incollection{gulmez2023improved,
   title = {Improved discrete queuing search algorithm for traveling salesman problem},
   author = {Gülmez, Burak},
   booktitle = {International Research in Engineering Sciences VI},
-  year = {2023}
+  year = {2023},
+  doi = {10.5281/zenodo.23037710}
 }</pre>
 <p><a href="../books.html">← Books &amp; Chapters</a></p>
-<script type="application/ld+json">{"@type": "Chapter", "name": "Improved discrete queuing search algorithm for traveling salesman problem", "headline": "Improved discrete queuing search algorithm for traveling salesman problem", "author": [{"@type": "Person", "name": "Burak Gülmez"}], "datePublished": "2023", "isPartOf": {"@type": "CreativeWork", "name": "International Research in Engineering Sciences VI"}, "@context": "https://schema.org"}</script>
+<script type="application/ld+json">{"@type": "Chapter", "name": "Improved discrete queuing search algorithm for traveling salesman problem", "headline": "Improved discrete queuing search algorithm for traveling salesman problem", "author": [{"@type": "Person", "name": "Burak Gülmez"}], "datePublished": "2023-07-31", "isPartOf": {"@type": "CreativeWork", "name": "International Research in Engineering Sciences VI"}, "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.23037710"}, "url": "https://doi.org/10.5281/zenodo.23037710", "sameAs": "https://doi.org/10.5281/zenodo.23037710", "abstract": "The traveling salesman problem (TSP) is a well-known NP-hard discrete combinatorial optimization problem, and exact approaches such as branch-and-bound, cutting planes and dynamic programming become ineffective as the number of nodes grows. This chapter applies the Queuing Search Algorithm (QSA), a recent metaheuristic, to the TSP for the first time. To adapt QSA to this combinatorial problem, solution arrays are converted to discrete values with an order-based decoding approach, the initial population is generated with the roulette wheel method, and the 2-opt local search is applied at every iteration to accelerate convergence and improve solution quality, yielding the Improved Discrete QSA (IQSA). Standard QSA and IQSA were run ten times on 31 TSPLIB benchmark instances ranging from 30 to 1002 cities, and mean values, standard deviations and gaps to the best-known solutions are reported. IQSA reaches the optimum on several instances and stays close to it on the others, clearly outperforming the standard QSA and the other algorithms compared. IQSA is therefore a very effective algorithm for the TSP and can be applied to other combinatorial and discrete problem types in future work. Keywords: Traveling salesman problem, Queuing search algorithm, Metaheuristics, Combinatorial optimization, 2-opt, TSPLIB Publication details: Book chapter in: International Research in Engineering Sciences VII, edited by Arif Emre Dursun, pp. 31-56. Eğitim Publishing, Konya, Türkiye, July 2023. ISBN: 978-625-6489-68-4. How to cite / Kaynak gösterimi APA 7: Gülmez, B. (2023). Improved Discrete Queuing Search Algorithm for Traveling Salesman Problem. In A. Dursun (Ed.), International Research in Engineering Sciences VII (pp. 31–56). Eğitim Publishing. https://doi.org/10.5281/zenodo.23037710 IEEE: B. Gülmez, \"Improved Discrete Queuing Search Algorithm for Traveling Salesman Problem,\" in International Research in Engineering Sciences VII , A. Dursun, Ed. Konya, Türkiye: Eğitim Publishing, 2023, pp. 31–56, doi: 10.5281/zenodo.23037710. Chicago: Gülmez, Burak. 2023. \"Improved Discrete Queuing Search Algorithm for Traveling Salesman Problem.\" In International Research in Engineering Sciences VII , edited by Arif Emre Dursun, 31–56. Konya, Türkiye: Eğitim Publishing. https://doi.org/10.5281/zenodo.23037710. MLA 9: Gülmez, Burak. \"Improved Discrete Queuing Search Algorithm for Traveling Salesman Problem.\" International Research in Engineering Sciences VII , edited by Arif Emre Dursun, Eğitim Publishing, 2023, pp. 31–56. https://doi.org/10.5281/zenodo.23037710. Harvard: Gülmez, B. (2023) 'Improved Discrete Queuing Search Algorithm for Traveling Salesman Problem', in A. Dursun (Ed.), International Research in Engineering Sciences VII . Konya, Türkiye: Eğitim Publishing, pp. 31–56. doi: 10.5281/zenodo.23037710. BibTeX: @incollection{Gulmez2023improved, author = {Gülmez, Burak}, title = {Improved Discrete Queuing Search Algorithm for Traveling Salesman Problem}, booktitle = {International Research in Engineering Sciences VII}, editor = {Dursun, Arif Emre}, pages = {31--56}, year = {2023}, publisher = {Eğitim Publishing}, address = {Konya, Türkiye}, isbn = {978-625-6489-68-4}, doi = {10.5281/zenodo.23037710} }", "@context": "https://schema.org"}</script>
 
 
 
